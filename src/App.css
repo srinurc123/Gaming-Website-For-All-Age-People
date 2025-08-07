@@ -1,16 +1,102 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+
+  background-image: url('../public/cvlr photo.png');
+  background-repeat: no-repeat;
+  background-size: cover;        
+  background-position: center;   
+  background-attachment: fixed;   
+
+  min-height: 100vh;
+}
 .App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background: linear-gradient(90deg, #15bde7 0%, #8a4a0a4c 90%);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  /* padding: 10px 42px; */
+  margin-top: -25px;
+  padding-top: 0px;
+  padding-bottom: 12px;
+  padding-left: 32px;
+  padding-right: 32px;
+  width: 400px;
+  max-width: 90vw;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.tab {
+  flex: 1;
+  padding: 10px 0;
+  cursor: pointer;
+  border: none;
+  background: #e6e6e6;
+  color: #222;
+  font-size: 1rem;
+  border-radius: 8px 8px 0 0;
+  transition: background 0.2s;
+}
+
+.tab.active {
+  background: linear-gradient(90deg, #0784f1 0%, #1e81b0 100%);
+  color: #fff;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px -25px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.form-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #242423 0%, #252525 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.form-btn:hover {
+  background: linear-gradient(90deg, #f508a6 0%, #2d09f8 100%);
+}
+
+.link {
+  color: #1e81b0;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.message {
+  margin-top: 10px;
+  color: #0f4c81;
+  font-size: 1rem;
 }
 
 .App-header {
@@ -36,3 +122,88 @@
     transform: rotate(360deg);
   }
 }
+
+.static-page {
+  background-color: #6309f3;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .card {
+  display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    width: 50%;
+   padding-top: 0px;
+  padding-bottom: 12px;
+  padding-left: 32px;
+  padding-right: 32px;
+  }
+  .login-name {
+    margin-top: -10px;
+    margin-bottom: 20px;
+    padding-top: 0px;  
+  }
+  .form-btn-logout {
+  position: fixed;
+  left: 82%;
+  background-color: #ff4d4f;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+.signup-button {
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+
+  }
+
+  @media (max-width: 768px) {
+  body {
+    background-image: url('../public/cvlr photo.png');
+    background-size: contain;
+    background-position: center center;
+  }
+
+  }
+
+  .thief-runner-wrapper {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90vw;
+  max-width: 800px;
+  padding: 20px;
+  background: transparent;
+  z-index: 120;
+}
+
+/* Responsive for phones */
+@media (max-width: 768px) {
+  .thief-runner-wrapper {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 97vw;
+    max-width: 340px;
+    min-width: 220px;
+    padding: 0;
+    border-radius: 1rem;
+    box-sizing: border-box;
+    background: transparent;
+    z-index: 120;
+    height: auto;
+    justify-content: center;
+    align-items: flex-start;
+  }
+}
+
