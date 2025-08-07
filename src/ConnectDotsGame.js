@@ -319,7 +319,7 @@ const ConnectDotsGame = () => {
 
   const gameComplete = () => {
     setMessage({
-      text: `Congratulations! You completed the ${currentShapeName} shape! 🎉`,
+      text: `Congratulations! You completed the ${currentShapeName} shape! `,
       type: 'success',
       visible: true
     });
@@ -380,7 +380,6 @@ const ConnectDotsGame = () => {
       }
     });
   };
-
   useEffect(() => {
     startNewGame();
   }, [difficulty]);
