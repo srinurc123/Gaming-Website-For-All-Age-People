@@ -1,2 +1,1 @@
-Login based Authentication page
-
+User Validation Form is a simple web project built using HTML, CSS, and JavaScript that validates user input fields before form submission. It includes validation for name, email, password, and confirm password fields. The form ensures that the name is not empty, the email follows a valid format, the password is at least 6 characters long, and the confirm password matches the password. Error messages are displayed in real-time to guide users. The project uses HTML5 for structure, CSS3 for styling, and JavaScript for validation logic. To run the project, clone the repository from GitHub and open the form.html file in a browse
